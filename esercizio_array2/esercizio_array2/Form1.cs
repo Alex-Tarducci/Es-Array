@@ -30,9 +30,12 @@ namespace esercizio_array2
 
             // Svuota prima la ListBox (così se premi il bottone due volte non duplica i nomi)
             lst_nomi.Items.Clear();
+            lst_nomi.MultiColumn = false;
 
-            // Inserisce i nomi nella ListBox
-            lst_nomi.Items.AddRange(nomi);
+            foreach (string nome in nomi)
+            {
+                lst_nomi.Items.Add(nome);
+            }
         }
     }
 }
