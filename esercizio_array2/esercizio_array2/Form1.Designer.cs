@@ -42,6 +42,7 @@
             this.btn_n5 = new System.Windows.Forms.Button();
             this.btn_n6 = new System.Windows.Forms.Button();
             this.lst_risultato = new System.Windows.Forms.ListBox();
+            this.lbl_risultati = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lbl_nomi
@@ -118,6 +119,7 @@
             this.btn_n1.TabIndex = 7;
             this.btn_n1.Text = "visualizzare cognome e nome dell\'intestatario e il suo saldo";
             this.btn_n1.UseVisualStyleBackColor = true;
+            this.btn_n1.Click += new System.EventHandler(this.btn_n1_Click);
             // 
             // btn_n2
             // 
@@ -177,12 +179,23 @@
             this.lst_risultato.Size = new System.Drawing.Size(231, 316);
             this.lst_risultato.TabIndex = 13;
             // 
+            // lbl_risultati
+            // 
+            this.lbl_risultati.AutoSize = true;
+            this.lbl_risultati.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_risultati.Location = new System.Drawing.Point(618, 80);
+            this.lbl_risultati.Name = "lbl_risultati";
+            this.lbl_risultati.Size = new System.Drawing.Size(82, 24);
+            this.lbl_risultati.TabIndex = 14;
+            this.lbl_risultati.Text = "Risultati";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.lbl_risultati);
             this.Controls.Add(this.lst_risultato);
             this.Controls.Add(this.btn_n6);
             this.Controls.Add(this.btn_n5);
@@ -220,6 +233,7 @@
         private System.Windows.Forms.Button btn_n5;
         private System.Windows.Forms.Button btn_n6;
         private System.Windows.Forms.ListBox lst_risultato;
+        private System.Windows.Forms.Label lbl_risultati;
     }
 }
 

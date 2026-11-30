@@ -22,5 +22,17 @@ namespace esercizio_array2
             
            
         }
+
+        private void btn_n1_Click(object sender, EventArgs e)
+        {
+            // I tuoi nomi già pronti
+            string[] nomi = { "Rossi Mario,Bianchi Luigi, Belli Giulia, Dotti Fabio, Merli Gianna, Zeri Giulio, Botti Maria " };
+
+            // Svuota prima la ListBox (così se premi il bottone due volte non duplica i nomi)
+            lst_nomi.Items.Clear();
+
+            // Inserisce i nomi nella ListBox
+            lst_nomi.Items.AddRange(nomi);
+        }
     }
 }
