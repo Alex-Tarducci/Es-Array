@@ -127,7 +127,9 @@ namespace esercizio_array2
 
         private void btn_n6_Click(object sender, EventArgs e)
         {
-
+            
         }
+
+        
     }
 }
