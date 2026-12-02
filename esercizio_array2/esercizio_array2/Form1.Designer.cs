@@ -130,6 +130,7 @@
             this.btn_n2.TabIndex = 8;
             this.btn_n2.Text = "visualizzare numero del conto e saldo";
             this.btn_n2.UseVisualStyleBackColor = true;
+            this.btn_n2.Click += new System.EventHandler(this.btn_n2_Click);
             // 
             // btn_n3
             // 
@@ -140,6 +141,7 @@
             this.btn_n3.TabIndex = 9;
             this.btn_n3.Text = "Visualizzare cognome e nome delle persone che hanno il conto in rosso";
             this.btn_n3.UseVisualStyleBackColor = true;
+            this.btn_n3.Click += new System.EventHandler(this.btn_n3_Click);
             // 
             // btn_n4
             // 
@@ -150,6 +152,7 @@
             this.btn_n4.TabIndex = 10;
             this.btn_n4.Text = "Visualizzare cognome e nome del cliente che ha il saldo massimo";
             this.btn_n4.UseVisualStyleBackColor = true;
+            this.btn_n4.Click += new System.EventHandler(this.btn_n4_Click);
             // 
             // btn_n5
             // 
@@ -160,6 +163,7 @@
             this.btn_n5.TabIndex = 11;
             this.btn_n5.Text = "Visualizzare la media dei saldi";
             this.btn_n5.UseVisualStyleBackColor = true;
+            this.btn_n5.Click += new System.EventHandler(this.btn_n5_Click);
             // 
             // btn_n6
             // 
@@ -170,6 +174,7 @@
             this.btn_n6.TabIndex = 12;
             this.btn_n6.Text = "Visualizzare l\'elenco dei cognomi dei clienti ordinati in base al saldo";
             this.btn_n6.UseVisualStyleBackColor = true;
+            this.btn_n6.Click += new System.EventHandler(this.btn_n6_Click);
             // 
             // lst_risultato
             // 
