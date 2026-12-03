@@ -47,6 +47,13 @@
             this.lbl_4 = new System.Windows.Forms.Label();
             this.lbl_5 = new System.Windows.Forms.Label();
             this.lbl_6 = new System.Windows.Forms.Label();
+            this.btn_riempimento = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.txt_numero = new System.Windows.Forms.TextBox();
+            this.lbl_inserimentonumero = new System.Windows.Forms.Label();
+            this.lbl_righe = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lbl_nomi
@@ -84,7 +91,7 @@
             this.lst_nomi.FormattingEnabled = true;
             this.lst_nomi.Location = new System.Drawing.Point(12, 111);
             this.lst_nomi.Name = "lst_nomi";
-            this.lst_nomi.Size = new System.Drawing.Size(113, 316);
+            this.lst_nomi.Size = new System.Drawing.Size(113, 147);
             this.lst_nomi.TabIndex = 3;
             this.lst_nomi.SelectedIndexChanged += new System.EventHandler(this.listBox1_SelectedIndexChanged);
             // 
@@ -93,7 +100,7 @@
             this.lst_numeri.FormattingEnabled = true;
             this.lst_numeri.Location = new System.Drawing.Point(207, 111);
             this.lst_numeri.Name = "lst_numeri";
-            this.lst_numeri.Size = new System.Drawing.Size(105, 316);
+            this.lst_numeri.Size = new System.Drawing.Size(105, 147);
             this.lst_numeri.TabIndex = 4;
             // 
             // lst_saldo
@@ -101,13 +108,13 @@
             this.lst_saldo.FormattingEnabled = true;
             this.lst_saldo.Location = new System.Drawing.Point(394, 111);
             this.lst_saldo.Name = "lst_saldo";
-            this.lst_saldo.Size = new System.Drawing.Size(102, 316);
+            this.lst_saldo.Size = new System.Drawing.Size(102, 147);
             this.lst_saldo.TabIndex = 5;
             // 
             // lbl_titolo
             // 
             this.lbl_titolo.AutoSize = true;
-            this.lbl_titolo.Font = new System.Drawing.Font("Microsoft Sans Serif", 32.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_titolo.Font = new System.Drawing.Font("Microsoft Sans Serif", 32.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_titolo.ForeColor = System.Drawing.Color.Black;
             this.lbl_titolo.Location = new System.Drawing.Point(188, 9);
             this.lbl_titolo.Name = "lbl_titolo";
@@ -122,7 +129,8 @@
             this.btn_n1.Name = "btn_n1";
             this.btn_n1.Size = new System.Drawing.Size(113, 79);
             this.btn_n1.TabIndex = 7;
-            this.btn_n1.Text = "visualizzare cognome e nome dell\'intestatario e il suo saldo";
+            this.btn_n1.Text = "visualizzare cognome e nome dell\'intestatario e il suo saldo a partire dal numero" +
+    "";
             this.btn_n1.UseVisualStyleBackColor = true;
             this.btn_n1.Click += new System.EventHandler(this.btn_n1_Click);
             // 
@@ -241,12 +249,84 @@
             this.lbl_6.TabIndex = 18;
             this.lbl_6.Text = "6";
             // 
+            // btn_riempimento
+            // 
+            this.btn_riempimento.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_riempimento.ForeColor = System.Drawing.Color.Lime;
+            this.btn_riempimento.Location = new System.Drawing.Point(197, 359);
+            this.btn_riempimento.Name = "btn_riempimento";
+            this.btn_riempimento.Size = new System.Drawing.Size(132, 77);
+            this.btn_riempimento.TabIndex = 19;
+            this.btn_riempimento.Text = "RIEMPI DATI";
+            this.btn_riempimento.UseVisualStyleBackColor = true;
+            this.btn_riempimento.Click += new System.EventHandler(this.button1_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(13, 305);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(0, 13);
+            this.label1.TabIndex = 20;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(394, 305);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(0, 13);
+            this.label2.TabIndex = 21;
+            // 
+            // txt_numero
+            // 
+            this.txt_numero.Location = new System.Drawing.Point(197, 321);
+            this.txt_numero.Name = "txt_numero";
+            this.txt_numero.Size = new System.Drawing.Size(132, 20);
+            this.txt_numero.TabIndex = 22;
+            // 
+            // lbl_inserimentonumero
+            // 
+            this.lbl_inserimentonumero.AutoSize = true;
+            this.lbl_inserimentonumero.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_inserimentonumero.Location = new System.Drawing.Point(185, 302);
+            this.lbl_inserimentonumero.Name = "lbl_inserimentonumero";
+            this.lbl_inserimentonumero.Size = new System.Drawing.Size(160, 13);
+            this.lbl_inserimentonumero.TabIndex = 23;
+            this.lbl_inserimentonumero.Text = "inserire il numero del conto";
+            // 
+            // lbl_righe
+            // 
+            this.lbl_righe.AutoSize = true;
+            this.lbl_righe.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_righe.Location = new System.Drawing.Point(158, 84);
+            this.lbl_righe.Name = "lbl_righe";
+            this.lbl_righe.Size = new System.Drawing.Size(14, 200);
+            this.lbl_righe.TabIndex = 24;
+            this.lbl_righe.Text = "|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(349, 83);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(14, 200);
+            this.label3.TabIndex = 25;
+            this.label3.Text = "|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.lbl_righe);
+            this.Controls.Add(this.lbl_inserimentonumero);
+            this.Controls.Add(this.txt_numero);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.btn_riempimento);
             this.Controls.Add(this.lbl_6);
             this.Controls.Add(this.lbl_5);
             this.Controls.Add(this.lbl_4);
@@ -294,6 +374,13 @@
         private System.Windows.Forms.Label lbl_4;
         private System.Windows.Forms.Label lbl_5;
         private System.Windows.Forms.Label lbl_6;
+        private System.Windows.Forms.Button btn_riempimento;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.TextBox txt_numero;
+        private System.Windows.Forms.Label lbl_inserimentonumero;
+        private System.Windows.Forms.Label lbl_righe;
+        private System.Windows.Forms.Label label3;
     }
 }
 

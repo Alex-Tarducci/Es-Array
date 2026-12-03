@@ -29,16 +29,12 @@ namespace esercizio_array2
 
         private void btn_n1_Click(object sender, EventArgs e)
         {
+            int i = Array.IndexOf(vConti, txt_numero.Text.Trim());
 
-            lst_nomi.Items.Clear();
-            lst_numeri.Items.Clear();
-            lst_saldo.Items.Clear();
-            for (int i = 0; i < vNomi.Length; i++)
-            {
-                lst_nomi.Items.Add(vNomi[i]);
-                lst_numeri.Items.Add(vConti[i]);
-                lst_saldo.Items.Add(vSaldi[i]);
-            }
+            if (i != -1)
+                MessageBox.Show($"{vNomi[i]}, {vSaldi[i]}");
+            else
+                MessageBox.Show("Conto non trovato, inserire il numero del conto e riprovare");
         }
 
         private void btn_n3_Click(object sender, EventArgs e)
@@ -126,10 +122,51 @@ namespace esercizio_array2
         }
 
         private void btn_n6_Click(object sender, EventArgs e)
-        {
+        { 
+        
+           
+            for (int i = 0; i < vSaldi.Length - 1; i++)
+            {
+                for (int j = 0; j < vSaldi.Length - 1 - i; j++)
+                {
+                    if (vSaldi[j] > vSaldi[j + 1])
+                    {
+                        
+                        double tempSaldo = vSaldi[j];
+                        vSaldi[j] = vSaldi[j + 1];
+                        vSaldi[j + 1] = tempSaldo;
+
+                        
+                        string tempNome = vNomi[j];
+                        vNomi[j] = vNomi[j + 1];
+                        vNomi[j + 1] = tempNome;
+                    }
+                }
+            }
+
             
+            string elenco = "";
+            for (int i = 0; i < vNomi.Length; i++)
+            {
+                elenco += vNomi[i] + " (" + vSaldi[i] + ")\n";
+            }
+
+            MessageBox.Show(elenco, "Ordinati per saldo");
+        
+        
         }
 
-        
+        private void button1_Click(object sender, EventArgs e)
+        {
+            lst_nomi.Items.Clear();
+            lst_numeri.Items.Clear();
+            lst_saldo.Items.Clear();
+            for (int i = 0; i < vNomi.Length; i++)
+            {
+                lst_nomi.Items.Add(vNomi[i]);
+                lst_numeri.Items.Add(vConti[i]);
+                lst_saldo.Items.Add(vSaldi[i]);
+            }
+        }
     }
 }
