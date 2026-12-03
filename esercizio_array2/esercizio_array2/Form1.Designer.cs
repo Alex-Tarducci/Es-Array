@@ -54,6 +54,11 @@
             this.lbl_inserimentonumero = new System.Windows.Forms.Label();
             this.lbl_righe = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.btn_modificanome = new System.Windows.Forms.Button();
+            this.label5 = new System.Windows.Forms.Label();
+            this.txt_nuovonome = new System.Windows.Forms.TextBox();
+            this.lbl_nuovonome = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lbl_nomi
@@ -314,12 +319,63 @@
             this.label3.TabIndex = 25;
             this.label3.Text = "|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|";
             // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(27, 305);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(98, 13);
+            this.label4.TabIndex = 26;
+            this.label4.Text = "modifica il nome";
+            // 
+            // btn_modificanome
+            // 
+            this.btn_modificanome.Location = new System.Drawing.Point(16, 332);
+            this.btn_modificanome.Name = "btn_modificanome";
+            this.btn_modificanome.Size = new System.Drawing.Size(115, 23);
+            this.btn_modificanome.TabIndex = 27;
+            this.btn_modificanome.Text = "modifica nome";
+            this.btn_modificanome.UseVisualStyleBackColor = true;
+            this.btn_modificanome.Click += new System.EventHandler(this.button1_Click_1);
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(379, 305);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(0, 13);
+            this.label5.TabIndex = 28;
+            // 
+            // txt_nuovonome
+            // 
+            this.txt_nuovonome.Location = new System.Drawing.Point(16, 416);
+            this.txt_nuovonome.Name = "txt_nuovonome";
+            this.txt_nuovonome.Size = new System.Drawing.Size(109, 20);
+            this.txt_nuovonome.TabIndex = 30;
+            // 
+            // lbl_nuovonome
+            // 
+            this.lbl_nuovonome.AutoSize = true;
+            this.lbl_nuovonome.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_nuovonome.Location = new System.Drawing.Point(9, 392);
+            this.lbl_nuovonome.Name = "lbl_nuovonome";
+            this.lbl_nuovonome.Size = new System.Drawing.Size(136, 13);
+            this.lbl_nuovonome.TabIndex = 31;
+            this.lbl_nuovonome.Text = "inserisci il nuovo nome";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.lbl_nuovonome);
+            this.Controls.Add(this.txt_nuovonome);
+            this.Controls.Add(this.label5);
+            this.Controls.Add(this.btn_modificanome);
+            this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.lbl_righe);
             this.Controls.Add(this.lbl_inserimentonumero);
@@ -381,6 +437,11 @@
         private System.Windows.Forms.Label lbl_inserimentonumero;
         private System.Windows.Forms.Label lbl_righe;
         private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Button btn_modificanome;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.TextBox txt_nuovonome;
+        private System.Windows.Forms.Label lbl_nuovonome;
     }
 }
 

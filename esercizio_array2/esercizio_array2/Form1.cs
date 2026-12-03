@@ -168,5 +168,46 @@ namespace esercizio_array2
                 lst_saldo.Items.Add(vSaldi[i]);
             }
         }
+
+        private void button1_Click_1(object sender, EventArgs e)
+        {
+            int indice = lst_nomi.SelectedIndex;
+
+            if (indice != -1)
+            {
+               
+                vNomi[indice] = txt_nuovonome.Text.Trim();
+
+                
+                lst_nomi.Items[indice] = vNomi[indice];
+                MessageBox.Show("Modificato con successo!");
+            }
+            else
+            {
+                MessageBox.Show("Seleziona prima un elemento dalla lista.");
+            }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            int indice = lst_nomi.SelectedIndex;
+
+            if (indice != -1)
+            {
+               
+                cognomeNome.RemoveAt(indice);
+                numeroConto.RemoveAt(indice);
+                saldo.RemoveAt(indice);
+
+                
+                lst_nomi.Items.RemoveAt(indice);
+
+                MessageBox.Show("Elemento eliminato con successo!");
+            }
+            else
+            {
+                MessageBox.Show("Seleziona prima l'elemento da eliminare.");
+            }
+        }
     }
 }
