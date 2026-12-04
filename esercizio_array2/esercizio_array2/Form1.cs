@@ -188,26 +188,6 @@ namespace esercizio_array2
             }
         }
 
-        private void button2_Click(object sender, EventArgs e)
-        {
-            int indice = lst_nomi.SelectedIndex;
-
-            if (indice != -1)
-            {
-               
-                cognomeNome.RemoveAt(indice);
-                numeroConto.RemoveAt(indice);
-                saldo.RemoveAt(indice);
-
-                
-                lst_nomi.Items.RemoveAt(indice);
-
-                MessageBox.Show("Elemento eliminato con successo!");
-            }
-            else
-            {
-                MessageBox.Show("Seleziona prima l'elemento da eliminare.");
-            }
-        }
+       
     }
 }
